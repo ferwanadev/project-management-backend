@@ -33,5 +33,5 @@ The first stage of a Kanban-style project management API for small teams and Ara
 
 ## Author
 
-[Mohammed Ferwana](https://github.com/hammoudFerwana), backend developer.
+[Mohammed Ferwana](https://github.com/ferwanadev), backend developer.
 [LinkedIn](https://www.linkedin.com/in/mohammed-ferwana) · mohammedferwana2@gmail.com
